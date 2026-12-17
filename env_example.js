@@ -1,0 +1,2 @@
+GROQ_API_KEY= xx
+PINECONE_API_KEY= xx 
