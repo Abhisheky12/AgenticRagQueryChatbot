@@ -100,6 +100,10 @@ Type `bye` to exit.
 
 ## How It Works
 
+<p align="center">
+  <img src="./assets/neon-workflow-infographic.png" alt="Agentic RAG workflow infographic" width="900">
+</p>
+
 1. The front-desk node receives the user's message.
 2. The model decides whether the query is conversational, marketing-related, or learning-support-related.
 3. Marketing queries use the built-in offers tool.
